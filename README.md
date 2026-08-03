@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![CI](https://img.shields.io/github/actions/workflow/status/your-name/ai-agent-orchestrator/ci.yml?label=CI)
+![CI](https://img.shields.io/github/actions/workflow/status/bition001/ai-agent-orchestrator/ci.yml?label=CI)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 ---
