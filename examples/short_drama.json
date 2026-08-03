@@ -1,0 +1,21 @@
+{
+  "pipeline": "short_drama",
+  "mock": true,
+  "interactive": false,
+  "output_dir": "output",
+  "inputs": {
+    "topic": "重生之我在职场复仇",
+    "episodes": "12",
+    "dubbing": "0"
+  },
+  "agents": {
+    "planner": "mock",
+    "scriptwriter": "mock",
+    "storyboarder": "mock",
+    "allocator": "mock",
+    "visual": "mock",
+    "music": "mock",
+    "mixer": "mock",
+    "qa": "mock"
+  }
+}
